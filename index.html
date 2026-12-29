@@ -225,6 +225,15 @@
       border: 1px solid #ddd;
       border-radius: 6px;
       padding: 18px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .project:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
     }
 
     html.dark .project {
@@ -232,9 +241,27 @@
       border-color: #333;
     }
 
+    html.dark .project:hover {
+      box-shadow: 0 6px 18px rgba(255, 255, 255, 0.05);
+    }
+
     .project h3 {
       font-size: 17px;
       margin-bottom: 8px;
+    }
+
+    .project h3 a {
+      color: #0066cc;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    html.dark .project h3 a {
+      color: #66aaff;
+    }
+
+    .project h3 a:hover {
+      text-decoration: underline;
     }
 
     .project p {
@@ -252,6 +279,7 @@
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
+      margin-top: 8px;
     }
 
     .tags li {
@@ -457,7 +485,7 @@
       <div class="projects">
 
         <div class="project">
-          <h3>Portfolio</h3>
+          <h3><a href="https://jayadeepravipati.github.io/Jayadeep-portfolio/" target="_blank" rel="noopener noreferrer">Portfolio</a></h3>
           <p>
             Designed and developed a personal portfolio website to showcase projects,
             skills, and achievements. Integrated a modern, responsive design with smooth
@@ -471,7 +499,7 @@
         </div>
 
         <div class="project">
-          <h3>Ride Share</h3>
+          <h3><a href="https://github.com/jayadeepravipati/ride" target="_blank" rel="noopener noreferrer">Ride Share</a></h3>
           <p>
             Developed a secure ride-sharing platform enabling users to create and book
             rides, view driver details, and manage profiles. Focused on user safety,
@@ -485,7 +513,7 @@
         </div>
 
         <div class="project">
-          <h3>DeepGifts</h3>
+          <h3><a href="https://play.google.com/store/apps/details?id=com.deepgiftscli" target="_blank" rel="noopener noreferrer">DeepGifts</a></h3>
           <p>
             DeepGifts is an Android e-commerce application developed using React Native
             and is currently under Google Play Console review.
@@ -493,6 +521,20 @@
           <ul class="tags">
             <li>React Native</li>
             <li>Android</li>
+          </ul>
+        </div>
+
+        <div class="project">
+          <h3><a href="https://rideon-frontend-zyfl-82vt242in-jd-603e.vercel.app/" target="_blank" rel="noopener noreferrer">RideOn</a></h3>
+          <p>
+            Developed a bike rental system where admins manage bikes by location, users
+            select a location and book bikes, and WhatsApp notifications are sent after
+            booking approval.
+          </p>
+          <ul class="tags">
+            <li>React</li>
+            <li>Node.js</li>
+            <li>MongoDB</li>
           </ul>
         </div>
 
